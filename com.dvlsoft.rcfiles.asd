@@ -36,7 +36,7 @@
 
 (in-package :com.dvlsoft.rcfiles.asdf)
 
-(defconstant +version+ "1.0"
+(defconstant +version+ "2.0"
   "Current version of CL-RCFiles.")
 
 (asdf:defsystem :com.dvlsoft.rcfiles
