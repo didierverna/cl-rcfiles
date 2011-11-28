@@ -1,4 +1,15 @@
-	    CL-RCFiles: Unix-like rc files for Common Lisp systems
+                                                             -*- outline -*-
+
+* Copyright (C) 2010, 2011 Didier Verna
+
+This file is part of CL-RCFiles.
+
+Copying and distribution of this file, with or without modification,
+are permitted in any medium without royalty provided the copyright
+notice and this notice are preserved.
+
+
+* CL-RCFiles: Unix-like rc files for Common Lisp systems
 
 
 This very small Common Lisp library provides a way to add initialization files
